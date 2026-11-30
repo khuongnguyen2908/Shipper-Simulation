@@ -27,7 +27,7 @@ Làm xong mục nào thì xóa (hoặc chuyển xuống "Đã xong gần đây")
   - Chủ game tự tạo dự án Firebase (Claude hướng dẫn từng bước), dán cấu hình vào code.
 
 ## 💬 Đang bàn
-### 📚 File bài học `docs/bai-hoc.md` (30/11 — XONG, chưa commit)
+### 📚 File bài học `docs/bai-hoc.md` (30/11 — XONG, commit 82c23c0)
 - Gom mọi lỗi đã sửa + bài học từ 155 commit và file này, để mang sang dự án khác cho AI đọc. Mục 0 dặn AI: áp khi khớp, HỎI khi vấn đề mới / bài học mâu thuẫn / bị kẹt.
 - Có bài học mới đáng giữ thì ghi thêm vào đó (mẫu: Triệu chứng → Nguyên nhân → Cách sửa → Bài học).
 
