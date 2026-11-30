@@ -27,6 +27,10 @@ Làm xong mục nào thì xóa (hoặc chuyển xuống "Đã xong gần đây")
   - Chủ game tự tạo dự án Firebase (Claude hướng dẫn từng bước), dán cấu hình vào code.
 
 ## 💬 Đang bàn
+### 📚 File bài học `docs/bai-hoc.md` (30/11 — XONG, chưa commit)
+- Gom mọi lỗi đã sửa + bài học từ 155 commit và file này, để mang sang dự án khác cho AI đọc. Mục 0 dặn AI: áp khi khớp, HỎI khi vấn đề mới / bài học mâu thuẫn / bị kẹt.
+- Có bài học mới đáng giữ thì ghi thêm vào đó (mẫu: Triệu chứng → Nguyên nhân → Cách sửa → Bài học).
+
 ### 💰 Tiền nhà 150k · tinh thần hao ½ · tiền đơn ×1,3 (06/11 — XONG, commit bed105f)
 - Tiền nhà: rentBase 150, rentStep 0 → kỳ nào cũng 150k.
 - Tinh thần: mọi khoản trừ ≈ ½ (kẹt xe 0,3 → 0,12/phút, sao 1★ −12 → −6…), thức quá 16 tiếng ×2 → ×1,5, ngồi ghế hồi 0,2/phút tới 80.
